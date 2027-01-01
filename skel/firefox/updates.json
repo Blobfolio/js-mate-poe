@@ -189,6 +189,11 @@
                     "version": "1.11.9",
                     "update_link": "https://github.com/Blobfolio/js-mate-poe/releases/download/v1.11.9/js-mate-poe_firefox_1.11.9.xpi",
                     "update_hash": "sha512:7b04d63b7e7fe8acaf6fcc8f5313a802dcc59efa638125e041c167c3c05a9ca47e3abb2c9982a7cbee9e06651656b5d20e9e20ce57181c8736c11e00a729f603"
+                },
+                {
+                    "version": "1.12.0",
+                    "update_link": "https://github.com/Blobfolio/js-mate-poe/releases/download/v1.12.0/js-mate-poe_firefox_1.12.0.xpi",
+                    "update_hash": "sha512:50e70b296658e9aaba00f199528d269feccec5186cbfea6dc28c37ec5a08d4eba9e88b40da88e63061b47628005c26f59bc03eaff35f5f5f6c0356a6c59cf5df"
                 }
             ]
         }
